@@ -2159,6 +2159,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Linear:AMS1117-3.3"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3766,6 +3865,17 @@
 		)
 		(uuid "e6c01ae5-ab0e-41a5-ae64-cfbc324c578e")
 	)
+	(text "Крепление платы: 4 × Ø2,5 мм, межосевое 51 × 86 мм."
+		(exclude_from_sim no)
+		(at 38.1 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "08a19b5a-5ef7-4c30-8352-6e4449efd38d")
+	)
 	(text "GEN_START Запуск \nстартера генератора"
 		(exclude_from_sim no)
 		(at 256.54 194.31 0)
@@ -3799,9 +3909,20 @@
 		)
 		(uuid "29957153-25ab-4975-bbd0-ec34e8b97f5e")
 	)
+	(text "Корпус: 88 × 107 × 59 мм."
+		(exclude_from_sim no)
+		(at 38.1 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "444c6416-df9a-4297-bab8-41b9c33b5745")
+	)
 	(text "D24/D25: проверить время отпускания контакторов."
 		(exclude_from_sim no)
-		(at 325.12 48.26 0)
+		(at 330.2 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3823,7 +3944,7 @@
 	)
 	(text "J2: +12 В через F2. \nКлючи подают +12 В на катушки."
 		(exclude_from_sim no)
-		(at 325.12 57.15 0)
+		(at 330.2 59.69 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3867,7 +3988,7 @@
 	)
 	(text "GEN_EN: переключение нагрузки на генератор"
 		(exclude_from_sim no)
-		(at 328.93 95.25 0)
+		(at 330.2 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3900,7 +4021,7 @@
 	)
 	(text "F2 подобрать по паспортам катушек. \nПредварительно 1,46 А на две катушки."
 		(exclude_from_sim no)
-		(at 255.27 26.67 0)
+		(at 252.73 26.67 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3938,6 +4059,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3286c7ca-0e66-4993-9c47-cf753f19906f")
+	)
+	(junction
+		(at 299.72 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "405cb75d-9c97-4fc2-943d-1085542edec8")
 	)
 	(junction
 		(at 311.15 69.85)
@@ -3986,12 +4113,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b40f7522-4dab-4ed1-9bfb-1250530becda")
-	)
-	(junction
-		(at 299.72 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "be1a2ff7-e0ed-499f-b22c-9155905e6f57")
 	)
 	(junction
 		(at 300.99 99.06)
@@ -4128,6 +4249,16 @@
 			(type default)
 		)
 		(uuid "0ca2b707-1121-48a4-af8a-5a26dd16998c")
+	)
+	(wire
+		(pts
+			(xy 299.72 176.53) (xy 299.72 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0cd00488-a14b-4a11-b113-603c71fe32a1")
 	)
 	(wire
 		(pts
@@ -4851,6 +4982,16 @@
 	)
 	(wire
 		(pts
+			(xy 300.99 176.53) (xy 299.72 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "999f48f2-6199-48b9-bb3b-392b8b14a747")
+	)
+	(wire
+		(pts
 			(xy 311.15 105.41) (xy 316.23 105.41)
 		)
 		(stroke
@@ -5471,7 +5612,7 @@
 			)
 		)
 	)
-	(global_label "COIL_12V"
+	(global_label "FUSED_12V"
 		(shape input)
 		(at 311.15 52.07 0)
 		(effects
@@ -5573,6 +5714,28 @@
 		(uuid "1dff27ee-eb64-483d-9a97-3a20b26f222a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 76.2 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "FUSED_12V"
+		(shape input)
+		(at 300.99 176.53 0)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify left)
+		)
+		(uuid "2678e3f2-89de-4feb-8464-b424d09d159a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 300.99 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5853,7 +6016,7 @@
 			)
 		)
 	)
-	(global_label "COIL_12V"
+	(global_label "FUSED_12V"
 		(shape passive)
 		(at 289.56 35.56 0)
 		(effects
@@ -5965,6 +6128,28 @@
 			)
 		)
 	)
+	(global_label "FUSED_12V"
+		(shape input)
+		(at 331.47 199.39 180)
+		(effects
+			(font
+				(size 0.9 0.9)
+			)
+			(justify right)
+		)
+		(uuid "a20b1e67-d1c7-4793-ae09-0756216c0248")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 331.47 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
 	(global_label "GEN_SW_ON"
 		(shape passive)
 		(at 163.83 205.74 0)
@@ -5987,31 +6172,7 @@
 			)
 		)
 	)
-	(global_label "+12V"
-		(shape input)
-		(at 331.47 199.39 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1 1)
-			)
-			(justify right)
-		)
-		(uuid "b9d397ab-2d06-4085-b0a5-a5ce33c061bb")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 325.1197 199.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "COIL_12V"
+	(global_label "FUSED_12V"
 		(shape input)
 		(at 311.15 88.9 0)
 		(effects
@@ -8166,7 +8327,7 @@
 		(dnp no)
 		(uuid "75fe4a76-13f5-4e1c-9b35-b3c3c347947c")
 		(property "Reference" "R89"
-			(at 285.14 110.16 0)
+			(at 283.21 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8177,7 +8338,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 285.14 113.36 0)
+			(at 283.21 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8498,84 +8659,6 @@
 			(project "House power feed processor"
 				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
 					(reference "#PWR0205")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 299.72 180.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "86fc6ba0-1d82-45df-a6cd-1c2f09c4762c")
-		(property "Reference" "#PWR016"
-			(at 299.72 184.15 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 299.72 175.768 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 299.72 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 299.72 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 299.72 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d1c78411-1593-4daf-9fbe-e59a4e25918f")
-		)
-		(instances
-			(project "House power feed processor"
-				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
-					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -9361,6 +9444,78 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 52.07 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b278a302-8420-4946-8277-915b03af63e7")
+		(property "Reference" "H1"
+			(at 52.07 53.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "MountingHole Ø2.5 mm"
+			(at 52.07 55.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm"
+			(at 52.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "House power feed processor"
+				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 300.99 92.71 0)
 		(unit 1)
@@ -9931,6 +10086,78 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 77.47 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d6d102cb-e52e-4510-9764-f27213904977")
+		(property "Reference" "H4"
+			(at 77.47 67.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "MountingHole Ø2.5 mm"
+			(at 77.47 69.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm"
+			(at 77.47 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 77.47 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "House power feed processor"
+				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 186.69 213.36 0)
 		(unit 1)
@@ -10215,6 +10442,78 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 77.47 58.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e7ca023b-68b2-4f75-8fd5-068816c4d691")
+		(property "Reference" "H2"
+			(at 77.47 53.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "MountingHole Ø2.5 mm"
+			(at 77.47 55.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm"
+			(at 77.47 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 77.47 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "House power feed processor"
+				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 175.26 146.05 0)
 		(unit 1)
@@ -10375,6 +10674,78 @@
 			(project "House power feed processor"
 				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
 					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 52.07 72.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e937f999-7422-4a9a-bf2e-87731bdb2d57")
+		(property "Reference" "H3"
+			(at 52.07 67.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "MountingHole Ø2.5 mm"
+			(at 52.07 69.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.5mm"
+			(at 52.07 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 52.07 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "House power feed processor"
+				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
+					(reference "H3")
 					(unit 1)
 				)
 			)
