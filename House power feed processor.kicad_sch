@@ -3876,7 +3876,7 @@
 		)
 		(uuid "08a19b5a-5ef7-4c30-8352-6e4449efd38d")
 	)
-	(text "GEN_START Запуск \nстартера генератора"
+	(text "Пуск и останов генератора\nU1 GPIO1 → GEN_START → Q6/Q7"
 		(exclude_from_sim no)
 		(at 256.54 194.31 0)
 		(effects
@@ -3887,7 +3887,7 @@
 		)
 		(uuid "1d347df1-9a2c-48c9-837c-05df13dba1db")
 	)
-	(text "G_START: +12 В удерживает работу двигателя"
+	(text "J5.3 G_START: +12 В — пуск и работа"
 		(exclude_from_sim no)
 		(at 321.31 185.42 0)
 		(effects
@@ -3931,7 +3931,7 @@
 		)
 		(uuid "54f19ca4-e6de-4197-8430-a43fc77ae22f")
 	)
-	(text "x: от пропадания сети до разрешения GEN. y: от восстановления сети до снятия G_START."
+	(text "Таймеры U1\nt: от пропадания сети до подачи G_START (по умолчанию 0 с).\nx: от подачи G_START до разрешения GEN при отсутствии сети.\ny: от возврата сети до снятия G_START."
 		(exclude_from_sim no)
 		(at 97.79 170.18 0)
 		(effects
@@ -3997,7 +3997,7 @@
 		)
 		(uuid "91887fe6-8212-4d59-9781-907bed774954")
 	)
-	(text "SW1: x/y в секундах, запись в NVS по нажатию.\nSW2: ручной пуск через U1."
+	(text "SW1: t/x/y в секундах, запись в NVS по нажатию.\nSW2: ручной пуск через U1 сразу."
 		(exclude_from_sim no)
 		(at 176.53 105.41 0)
 		(effects
@@ -4008,9 +4008,9 @@
 		)
 		(uuid "da46d5a1-1de6-4de3-a9f9-4f61886dc3d4")
 	)
-	(text "U1: выходы GEN_START и GEN_EN активны при 1. \nПодтяжки выходов к GND на листе драйверов."
+	(text "Возврат сети отменяет ожидающий автопуск.\nGEN_START (GPIO1) и GEN_EN (GPIO10) активны при 1.\nПри наличии сети ручной пуск не переключает контакторы."
 		(exclude_from_sim no)
-		(at 97.79 176.53 0)
+		(at 97.79 181.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7435,7 +7435,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
+		(property "Footprint" "Connector_Degson_2EDG:2EDGR-5.0-03P-Horizontal"
 			(at 344.17 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -7460,6 +7460,16 @@
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 344.17 199.39 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "descr" ""
+			(at 344.17 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

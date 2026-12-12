@@ -2807,12 +2807,6 @@
 		(uuid "5ff38eae-f212-42f1-b007-e98b2ba386ce")
 	)
 	(junction
-		(at 151.13 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d374935-7595-461f-9331-b192dc5da878")
-	)
-	(junction
 		(at 78.74 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3679,101 +3673,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 151.13 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0db20e80-60d3-46c6-8634-68d4c2d70639")
-		(property "Reference" "#FLG05"
-			(at 151.13 86.995 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 151.13 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 151.13 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 151.13 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "descr" ""
-			(at 151.13 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c438b6ca-7923-4567-8b3a-3bf560bceb86")
-		)
-		(instances
-			(project "House power feed processor"
-				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb/83d7ce3f-2410-4da5-8de9-8d3672ba2bca"
-					(reference "#FLG05")
-					(unit 1)
-					(variant
-						(name "3v3 module")
-						(field
-							(name "Value")
-							(value "3.3V")
-						)
-					)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 78.74 96.52 0)
 		(unit 1)
@@ -4398,7 +4297,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "KF7.62-2P"
+		(property "Value" "2EDGR-5.0-020"
 			(at 118.11 193.0399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4409,7 +4308,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Local:ScrewTerminal_KF7.62_2P"
+		(property "Footprint" "Connector_Degson_2EDG:2EDGR-5.0-02P-Horizontal"
 			(at 120.65 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -4656,7 +4555,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Reserve 12V / 8A"
+		(property "Value" "2EDGR-5.0-020"
 			(at 58.42 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4667,7 +4566,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Local:ScrewTerminal_KF7.62_2P"
+		(property "Footprint" "Connector_Degson_2EDG:2EDGR-5.0-02P-Horizontal"
 			(at 60.96 96.52 0)
 			(hide yes)
 			(show_name no)
