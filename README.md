@@ -4,15 +4,15 @@ English · [Русский](README.ru.md)
 
 ESP32-C3 controller for a backup power system with a Hyundai DHY 8500LE generator. It detects mains loss, drives external contactor coils and provides start and charging connections for the generator’s ATS interface.
 
-![KiCad 3D render of the current controller and front-panel sections](images/board-3d.png)
+![KiCad 3D render of the current controller and front-panel sections](Documents/images/board-3d.png)
 
 *3D render of the current `resize-pcb` layout. Both sections are shown as laid out in KiCad.*
 
 ## System diagram
 
-[![Generator backup power system block diagram](images/generator-diagram.png)](Generator.pdf)
+[![Generator backup power system block diagram](Documents/images/generator-diagram.png)](Generator.pdf)
 
-[Open the English diagram as a PDF](Generator.pdf) · [Controller repository](https://github.com/abel-msk/House-power-feed-processor) · [Backup UPS repository](https://github.com/abel-msk/Backup-UPS-12v-Compact)
+[Open the English diagram as a PDF](Documents/Generator.pdf) · [Controller repository](https://github.com/abel-msk/House-power-feed-processor) · [Backup UPS repository](https://github.com/abel-msk/Backup-UPS-12v-Compact)
 
 ## What it does
 
@@ -30,7 +30,7 @@ ESP32-C3 controller for a backup power system with a Hyundai DHY 8500LE generato
 | **J5** | [Hyundai generator ATS interface](#j5-generator-ats-pinout). |
 | **J6/J7**, **J8/J9** | Main board and front-panel interconnects for power and signals. |
 
-The [12/24 V coil supply notes](Питание%20катушек%2012%20и%2024%20В.md) describe an optional design for 24 V coils.
+The [12/24 V coil supply notes](Documents/Питание%20катушек%2012%20и%2024%20В.md) describe an optional design for 24 V coils.
 
 ## J5 generator ATS pinout
 
@@ -46,7 +46,7 @@ These are the pin numbers on the controller PCB. Check the corresponding contact
 
 ## Enclosure
 
-![DIN-rail enclosure pictured in the DIN-72 × 87.5 mm KiCad template](images/enclosure.png)
+![DIN-rail enclosure pictured in the DIN-72 × 87.5 mm KiCad template](Documents/images/enclosure.png)
 
 [View the enclosure on AliExpress](https://aliexpress.ru/item/1005013489933931.html?sku_id=12000061323322890)
 
