@@ -44,9 +44,13 @@ J5 — трёхконтактный разъём на плате контрол�
 
 Номера относятся к разъёму на плате контроллера. Перед подключением сверьте ответные контакты кабеля на стороне ATS Hyundai DHY 8500LE.
 
+![Нумерация контактов круглого разъёма ATS Hyundai, вид спереди, ключ сверху](Documents/images/hyundai-ats-connector.png)
+
+На рисунке показан круглый разъём со стороны генератора. Сверьте его с цифрами на корпусе разъёма вашего экземпляра. [Фото разъёма для сверки](https://www.gencontrol.co.uk/timer-and-wireless-control.html)
+
 ## Корпус
 
-![Корпус на DIN-рейку из описания шаблона KiCad DIN‑72 × 87,5 мм](images/enclosure.png)
+![Корпус на DIN-рейку из описания шаблона KiCad DIN‑72 × 87,5 мм](Documents/images/enclosure.png)
 
 [Корпус на AliExpress](https://aliexpress.ru/item/1005013489933931.html?sku_id=12000061323322890)
 
@@ -54,8 +58,8 @@ J5 — трёхконтактный разъём на плате контрол�
 
 ## Файлы KiCad
 
-- [Проект](../House%20power%20feed%20processor.kicad_pro)
-- [Главная схема](../House%20power%20feed%20processor.kicad_sch) · [Детектор сети](../sensor220.kicad_sch)
-- [Печатная плата](../House%20power%20feed%20processor.kicad_pcb)
+- [Проект](House%20power%20feed%20processor.kicad_pro)
+- [Главная схема](House%20power%20feed%20processor.kicad_sch) · [Детектор сети](sensor220.kicad_sch)
+- [Печатная плата](House%20power%20feed%20processor.kicad_pcb)
 
 Разводка в работе. Перед изготовлением проверьте окончательные контуры плат, DRC, изоляционные зазоры сетевой части и посадку в корпус.

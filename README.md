@@ -44,6 +44,10 @@ J5 is the controller-side 3-pin, 5.0 mm pitch connector. Pin 1 has a rectangular
 
 These are the pin numbers on the controller PCB. Check the corresponding contacts on the Hyundai DHY 8500LE end of the ATS cable before connecting it.
 
+![Reference numbering of the three-pin Hyundai ATS socket, viewed from the front with the key at the top](Documents/images/hyundai-ats-connector.png)
+
+The drawing shows the circular socket on the generator side. Compare it with the molded pin numbers on your unit. [Reference socket photo](https://www.gencontrol.co.uk/timer-and-wireless-control.html)
+
 ## Enclosure
 
 ![DIN-rail enclosure pictured in the DIN-72 × 87.5 mm KiCad template](Documents/images/enclosure.png)
