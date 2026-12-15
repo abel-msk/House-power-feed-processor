@@ -22,6 +22,24 @@ ESP32-C3 controller for a backup power system with a Hyundai DHY 8500LE generato
 
 ## Connections
 
+### Battery transfer and optional backup source
+
+Estimated transfer time from mains loss to the battery-backed AC source is **30–60 ms** if that source is already supplying AC. The estimate includes mains-loss detection and the BAT contactor closing time. The Finder 22.44/22.64 datasheet lists a **20 ms** operate time. Actual interruption time depends on the detector, contactor and backup source and has yet to be measured on the assembled system. [Finder Series 22 datasheet](https://cdn.findernet.com/app/uploads/S22IT.pdf#page=5)
+
+For mains-to-generator operation without a battery-backed AC source, leave **J2.1 (`BAT_SW_ON`)** unconnected and omit the BAT contactor. The controller still needs a backed-up 12 V DC supply at **J4** so it can start the generator during an outage.
+
+The controller can be used with any generator that supports external automatic start and stop, provided the interface matches the generator. J5 supplies a maintained +12 V start/run command. Use a suitable adapter for a generator with dry-contact or another control interface, and connect `G_CHARGE` only if its charging input supports it.
+
+### Contactor examples
+
+| Finder 22.44 | Finder 22.64 |
+|---|---|
+| ![Finder 22.44 modular contactor](Documents/images/contactor-finder-22-44.png) | ![Finder 22.64 modular contactor](Documents/images/contactor-finder-22-64.png) |
+
+The catalog photos show 230 V coil variants. For direct connection to J2, select a **12 V DC** coil and the contact arrangement required by the transfer circuit, such as **2NO + 2NC**. [Photos and variants in the Finder catalog](https://cdn.findernet.com/app/uploads/S22IT.pdf#page=5)
+
+### Connector summary
+
 | Ref. | Function |
 |---|---|
 | **J3** | AC mains presence input for the optocoupler detector. |
