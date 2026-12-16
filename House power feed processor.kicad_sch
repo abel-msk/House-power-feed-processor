@@ -2058,8 +2058,8 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Display_Graphic:ER_OLEDM0.91_1x-I2C"
-			(exclude_from_sim no)
+		(symbol "Display_Local:OLED_128x64_0.96_I2C"
+			(exclude_from_sim yes)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
@@ -2074,7 +2074,7 @@
 					)
 				)
 			)
-			(property "Value" "ER_OLEDM0.91_1x-I2C"
+			(property "Value" "OLED_128x64_I2C"
 				(at 14.224 -10.668 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2084,7 +2084,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Display:ER_OLEDM0.91_1x-I2C"
+			(property "Footprint" "Display_Local:OLED_SSD1306_128x64"
 				(at 18.034 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2117,7 +2117,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "EastRising"
+			(property "ki_keywords" "Display, OLED, i2c"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2139,7 +2139,7 @@
 					)
 				)
 			)
-			(symbol "ER_OLEDM0.91_1x-I2C_1_1"
+			(symbol "OLED_128x64_0.96_I2C_1_1"
 				(rectangle
 					(start -7.62 7.62)
 					(end 7.62 -7.62)
@@ -4778,16 +4778,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 196.85) (xy 55.88 199.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16a134dd-bf31-4345-90fb-dd9a352fa25e")
-	)
-	(wire
-		(pts
 			(xy 59.69 152.4) (xy 86.36 152.4)
 		)
 		(stroke
@@ -4848,6 +4838,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 173.99) (xy 55.88 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1df739fa-1edc-4705-9afd-5ac8895f6622")
+	)
+	(wire
+		(pts
 			(xy 345.44 74.93) (xy 347.98 74.93)
 		)
 		(stroke
@@ -4865,16 +4865,6 @@
 			(type default)
 		)
 		(uuid "1f88b2c8-c831-4b39-a94c-034853422efb")
-	)
-	(wire
-		(pts
-			(xy 54.61 218.44) (xy 66.04 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20dc2563-cbb2-4a4d-bc8c-0c1433e76f06")
 	)
 	(wire
 		(pts
@@ -4915,16 +4905,6 @@
 			(type default)
 		)
 		(uuid "281efb56-72e4-4f8e-b69b-6e4f497986d3")
-	)
-	(wire
-		(pts
-			(xy 54.61 223.52) (xy 55.88 223.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "289e6045-47f9-4b9a-9e30-2327f2efbd58")
 	)
 	(wire
 		(pts
@@ -5028,16 +5008,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 173.99) (xy 55.88 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3e36fac9-fbd5-44f5-9d9f-1faff045b40e")
-	)
-	(wire
-		(pts
 			(xy 68.58 149.86) (xy 68.58 154.94)
 		)
 		(stroke
@@ -5095,16 +5065,6 @@
 			(type default)
 		)
 		(uuid "485485dc-d40f-4925-b117-20fc0c816d82")
-	)
-	(wire
-		(pts
-			(xy 66.04 189.23) (xy 71.12 189.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "49c3e90b-9412-4b3a-b85b-d129e71404fe")
 	)
 	(wire
 		(pts
@@ -5258,6 +5218,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 184.15) (xy 71.12 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bb3c0e9-df3b-4d5d-8d07-c842b52b5b1f")
+	)
+	(wire
+		(pts
 			(xy 113.03 91.44) (xy 127 91.44)
 		)
 		(stroke
@@ -5265,16 +5235,6 @@
 			(type default)
 		)
 		(uuid "6dceff1b-59f3-49a9-9189-97517b5f52ca")
-	)
-	(wire
-		(pts
-			(xy 54.61 215.9) (xy 57.15 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "70627c5b-c88c-4b29-b0b7-e8f858b27c4d")
 	)
 	(wire
 		(pts
@@ -5488,6 +5448,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 189.23) (xy 71.12 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b5a571d-ac1d-4afa-ae2f-6ccaa125ca60")
+	)
+	(wire
+		(pts
 			(xy 135.89 222.25) (xy 135.89 227.33)
 		)
 		(stroke
@@ -5698,16 +5668,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 220.98) (xy 55.88 220.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad09c847-30c7-41aa-b20c-397e2619df79")
-	)
-	(wire
-		(pts
 			(xy 158.75 127) (xy 158.75 134.62)
 		)
 		(stroke
@@ -5735,16 +5695,6 @@
 			(type default)
 		)
 		(uuid "afc76373-8ee4-4e0e-a79f-d3aa4b38729b")
-	)
-	(wire
-		(pts
-			(xy 66.04 218.44) (xy 66.04 227.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b29577aa-aee7-4768-93ab-c5193adda67f")
 	)
 	(wire
 		(pts
@@ -5835,6 +5785,16 @@
 			(type default)
 		)
 		(uuid "c2a3540d-67ae-4ce9-9e70-a593a5b4b309")
+	)
+	(wire
+		(pts
+			(xy 55.88 196.85) (xy 55.88 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2e5555b-5715-4879-8950-f18aff16a7d4")
 	)
 	(wire
 		(pts
@@ -5948,16 +5908,6 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 184.15) (xy 71.12 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e16c45af-f961-482c-a63b-418e0604caa4")
-	)
-	(wire
-		(pts
 			(xy 167.64 127) (xy 167.64 134.62)
 		)
 		(stroke
@@ -6065,16 +6015,6 @@
 			(type default)
 		)
 		(uuid "f4fa2c9f-b33f-406f-a8f0-bb7c528a4a40")
-	)
-	(wire
-		(pts
-			(xy 57.15 215.9) (xy 57.15 214.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f7449d61-a78a-4530-a476-ca3d2d909477")
 	)
 	(wire
 		(pts
@@ -6538,30 +6478,6 @@
 			)
 		)
 	)
-	(global_label "SDA"
-		(shape input)
-		(at 55.88 223.52 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "2b9abd42-fca7-4e37-9ebd-8249c4fb21f4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.3728 223.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "GEN_SW_ON"
 		(shape passive)
 		(at 316.23 105.41 0)
@@ -6654,7 +6570,7 @@
 	)
 	(global_label "SCL"
 		(shape input)
-		(at 71.12 189.23 0)
+		(at 71.12 184.15 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6664,7 +6580,7 @@
 		)
 		(uuid "49e2625e-2b18-4495-8e23-e2d71122f0c9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.6128 189.23 0)
+			(at 77.6128 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6678,7 +6594,7 @@
 	)
 	(global_label "SDA"
 		(shape input)
-		(at 71.12 184.15 0)
+		(at 71.12 189.23 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6688,7 +6604,7 @@
 		)
 		(uuid "4a2612b0-046a-4592-bf4f-abf911e2a045")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 77.6128 184.15 0)
+			(at 77.6128 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6946,30 +6862,6 @@
 			)
 		)
 	)
-	(global_label "SCL"
-		(shape input)
-		(at 55.88 220.98 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a07409cf-f571-47e2-99d4-fc82f4e7dd17")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.3728 220.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
 	(global_label "FUSED_12V"
 		(shape input)
 		(at 331.47 199.39 180)
@@ -7169,8 +7061,9 @@
 		)
 	)
 	(symbol
-		(lib_id "Display_Graphic:ER_OLEDM0.91_1x-I2C")
-		(at 55.88 186.69 180)
+		(lib_id "Display_Local:OLED_128x64_0.96_I2C")
+		(at 55.88 186.69 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7178,10 +7071,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "04efaf19-291b-4031-a634-fb6d0d16a68d")
 		(property "Reference" "U4"
-			(at 46.99 185.4199 0)
+			(at 46.99 187.9601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7191,8 +7083,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ER_OLEDM0.91_1x-I2C"
-			(at 46.99 187.9599 0)
+		(property "Value" "OLED_128x64_I2C"
+			(at 46.99 185.4201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7202,8 +7094,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Display:ER_OLEDM0.91_1x-I2C"
-			(at 37.846 173.99 0)
+		(property "Footprint" "Display_Local:OLED_SSD1306_128x64"
+			(at 37.846 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7214,7 +7106,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-OLEDM0.91-1_Datasheet.pdf"
-			(at 13.208 171.958 0)
+			(at 13.208 201.422 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7225,7 +7117,7 @@
 			)
 		)
 		(property "Description" "SSD1306 OLED module, 0.91 inch, 128x32, I2C"
-			(at 29.21 169.926 0)
+			(at 29.21 203.454 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8008,85 +7900,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 66.04 227.33 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "23169c54-d1a0-4a94-a91c-8b407aaf7a87")
-		(property "Reference" "#PWR027"
-			(at 66.04 233.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 66.04 232.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 66.04 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 66.04 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 66.04 227.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7103cce9-e48a-4a9b-b758-d9df073ff97f")
-		)
-		(instances
-			(project "House power feed processor"
-				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
-					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 95.25 252.73 0)
 		(unit 1)
 		(body_style 1)
@@ -8264,7 +8077,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED Blue"
+		(property "Value" "LED Start"
 			(at 187.96 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8275,7 +8088,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 182.88 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -9572,7 +9385,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED Blue"
+		(property "Value" "LED BAT"
 			(at 140.97 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9583,7 +9396,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 135.89 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -10079,7 +9892,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED Blue"
+		(property "Value" "LED GEN"
 			(at 165.1 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10090,7 +9903,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 160.02 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -10692,7 +10505,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED Green"
+		(property "Value" "LED ON"
 			(at 100.33 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10703,7 +10516,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 95.25 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -11589,104 +11402,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x04")
-		(at 49.53 218.44 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d4783835-63cd-46e8-a5b0-03a15f2647f5")
-		(property "Reference" "J10"
-			(at 46.99 218.4399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04"
-			(at 46.99 220.9799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
-			(at 49.53 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 49.53 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 49.53 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "descr" ""
-			(at 49.53 218.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "12adfc9a-bc82-4b30-998d-a734cab2c574")
-		)
-		(pin "1"
-			(uuid "26cc58bc-d32a-46b5-8bc6-fb9937190860")
-		)
-		(pin "4"
-			(uuid "c6c41655-f985-430e-8632-a0f6d3c84cce")
-		)
-		(pin "3"
-			(uuid "3c9a5214-cfc0-42e5-9b0d-e69369b1d975")
-		)
-		(instances
-			(project "House power feed processor"
-				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
-					(reference "J10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 114.3 100.33 0)
 		(unit 1)
@@ -12290,85 +12005,6 @@
 			(project "House power feed processor"
 				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
 					(reference "R72")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 57.15 214.63 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "df72b80a-f62a-4c85-90b8-39f278e808cb")
-		(property "Reference" "#PWR026"
-			(at 57.15 218.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 57.15 209.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 57.15 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 57.15 214.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d94c7902-5ee6-4652-a0d4-bfb7d13ea015")
-		)
-		(instances
-			(project "House power feed processor"
-				(path "/c9710cb8-05d7-463c-8ca3-eafa79ad48bb"
-					(reference "#PWR026")
 					(unit 1)
 				)
 			)
@@ -13143,7 +12779,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LED Green"
+		(property "Value" "LED 220v"
 			(at 120.65 238.76 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13154,7 +12790,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "LED_THT:LED_D5.0mm"
+		(property "Footprint" "LED_THT:LED_D3.0mm"
 			(at 115.57 238.76 0)
 			(hide yes)
 			(show_name no)

@@ -366,186 +366,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:C_Polarized_Small_US"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "C"
-				(at 0.254 1.778 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C_Polarized_Small_US"
-				(at 0.254 -2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Polarized capacitor, small US symbol"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "CP_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "C_Polarized_Small_US_0_1"
-				(polyline
-					(pts
-						(xy -1.524 0.508) (xy 1.524 0.508)
-					)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 1.524) (xy -0.762 1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 1.27) (xy -1.016 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -1.524 -0.762)
-					(mid 0 -0.3734)
-					(end 1.524 -0.762)
-					(stroke
-						(width 0.3048)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_Polarized_Small_US_1_1"
-				(pin passive line
-					(at 0 2.54 270)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 90)
-					(length 2.032)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -3559,14 +3379,14 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized_Small_US")
+		(lib_id "Device:C_Small")
 		(at 184.15 199.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
-		(in_pos_files no)
+		(in_pos_files yes)
 		(dnp no)
 		(uuid "02dc915d-32cf-41f3-87c9-6ee4ea0dddac")
 		(property "Reference" "C2"
@@ -3580,7 +3400,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF / 400V"
+		(property "Value" "220nF/400V"
 			(at 187.706 199.898 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3591,7 +3411,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D9.0mm_W5.0mm_P10.00mm"
 			(at 184.15 199.39 0)
 			(hide yes)
 			(show_name no)
@@ -3613,18 +3433,18 @@
 				)
 			)
 		)
-		(property "Description" "400v"
-			(at 187.325 202.565 0)
+		(property "Description" "Polypropylene film, 220 nF, 400 V DC, nonpolar. With LTV-817A, simulated BAT_SW_ON delay 8–11 ms after mains loss at 220 V AC."
+			(at 184.15 209.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "descr" ""
+		(property "descr" "ELECYINGFO CBB 224 400V 0,22 мкФ"
 			(at 189.865 202.565 0)
 			(hide yes)
 			(show_name no)
@@ -4184,7 +4004,7 @@
 				)
 			)
 		)
-		(property "Value" "LTV-817C"
+		(property "Value" "LTV-817A"
 			(at 212.09 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4219,7 +4039,7 @@
 				(justify left)
 			)
 		)
-		(property "Description" "Lite-On phototransistor optocoupler, CTR rank C"
+		(property "Description" "Lite-On phototransistor optocoupler, CTR rank A. DIP-4, 5 кВ RMS, CTR 80–160% at IF = 5 mA, VCE = 5 V, Ta = 25 °C"
 			(at 213.995 206.375 0)
 			(hide yes)
 			(show_name no)
@@ -4230,7 +4050,7 @@
 				)
 			)
 		)
-		(property "descr" "DIP-4, 5 кВ RMS, CTR 200–400% при 5 мА"
+		(property "descr" "DIP-4, 5 кВ RMS, CTR 80–160% at IF = 5 mA, VCE = 5 V, Ta = 25 °C"
 			(at 212.09 201.295 0)
 			(hide yes)
 			(show_name no)
@@ -4241,7 +4061,7 @@
 				)
 			)
 		)
-		(property "Stock ID" "120"
+		(property "Stock ID" ""
 			(at 212.09 193.04 0)
 			(hide yes)
 			(show_name no)

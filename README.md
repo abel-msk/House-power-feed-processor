@@ -6,7 +6,7 @@ ESP32-C3 controller for a backup power system with a Hyundai DHY 8500LE generato
 
 ![KiCad 3D render of the current controller and front-panel sections](Documents/images/board-3d.png)
 
-*3D render of the current `resize-pcb` layout. Both sections are shown as laid out in KiCad.*
+*KiCad 3D render of revision 2.1 with the 128 × 64 OLED.*
 
 ## System diagram
 
@@ -24,7 +24,7 @@ ESP32-C3 controller for a backup power system with a Hyundai DHY 8500LE generato
 
 ### Battery transfer and optional backup source
 
-Estimated transfer time from mains loss to the battery-backed AC source is **30–60 ms** if that source is already supplying AC. The estimate includes mains-loss detection and the BAT contactor closing time. The Finder 22.44/22.64 datasheet lists a **20 ms** operate time. Actual interruption time depends on the detector, contactor and backup source and has yet to be measured on the assembled system. [Finder Series 22 datasheet](https://cdn.findernet.com/app/uploads/S22IT.pdf#page=5)
+Estimated transfer time from mains loss to the battery-backed AC source is **28–31 ms** if that source is already supplying AC. The estimate uses the simulated 8–11 ms BAT_SW_ON delay with C2 = 220 nF and LTV-817A. It includes mains-loss detection and the BAT contactor closing time. The Finder 22.44/22.64 datasheet lists a **20 ms** operate time. Actual interruption time depends on the detector, contactor and backup source and has yet to be measured on the assembled system. [Finder Series 22 datasheet](https://cdn.findernet.com/app/uploads/S22IT.pdf#page=5)
 
 For mains-to-generator operation without a battery-backed AC source, leave **J2.1 (`BAT_SW_ON`)** unconnected and omit the BAT contactor. The controller still needs a backed-up 12 V DC supply at **J4** so it can start the generator during an outage.
 
@@ -32,11 +32,11 @@ The controller can be used with any generator that supports external automatic s
 
 ### Contactor examples
 
-| Finder 22.44 | Finder 22.64 |
+| Finder 22.44.0.012.4610 | CHINT NCH8-63/22 |
 |---|---|
-| ![Finder 22.44 modular contactor](Documents/images/contactor-finder-22-44.png) | ![Finder 22.64 modular contactor](Documents/images/contactor-finder-22-64.png) |
+| ![Finder 22.44.0.012.4610](Documents/images/contactor-finder-224400124610.jpg) | ![CHINT NCH8-63/22](Documents/images/contactor-chint-nch8-63-22.jpg) |
 
-The catalog photos show 230 V coil variants. For direct connection to J2, select a **12 V DC** coil and the contact arrangement required by the transfer circuit, such as **2NO + 2NC**. [Photos and variants in the Finder catalog](https://cdn.findernet.com/app/uploads/S22IT.pdf#page=5)
+Both photos show **2NO + 2NC** contactors. The Finder has a **12 V AC/DC** coil. The CHINT pictured has a **220/230 V AC** coil and requires a separate driver and coil supply for use with J2. [Finder photo source](https://us.rs-online.com/product/finder/22-44-0-012-4610/70748173/) · [CHINT photo source](https://tecki.vn/p1.73100346.5283916049-khoi-dong-tu-chint-4p-nch8-2540-nch8-6340-4no-6322-2no-2nc-25a-63a-220v-dung-cho-dien-3-pha-4-pha-380v)
 
 ### Connector summary
 
